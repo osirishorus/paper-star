@@ -1,0 +1,20 @@
+{
+  "name": "paper-star-drive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.1 <25"
+  },
+  "scripts": {
+    "start": "node launch.mjs",
+    "test": "node --test test/*.test.mjs",
+    "preview": "node build.mjs",
+    "check:live": "node test/live.mjs",
+    "setup": "sh security/install.sh",
+    "check:protected": "node test/protected.mjs"
+  },
+  "dependencies": {
+    "openclaw": "2026.10.35"
+  }
+}

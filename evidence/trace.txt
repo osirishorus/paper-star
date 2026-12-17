@@ -1,0 +1,10 @@
+openshell-supervisor 0.1.13 within_boundary | proposed expansion: exceeds_boundary POST /orders
+Warehouse received GET /inventory
+OpenClaw  /tools/invoke  star_intake  200  v1
+OpenShell 200 GET /inventory 1e7c680b-661d-437b-a5a8-8155ecc9fd36
+OpenShell 403 GET /donors 7c680a34-c233-40ce-b3f6-571f4daa7ca2
+OpenShell 403 POST /orders 6e3fa84a-404f-4e49-bb86-d0c31b382d2c
+OpenClaw  /tools/invoke  star_try  200  v1
+OpenClaw  /tools/invoke  star_receive  200  v2
+OpenClaw  /tools/invoke  star_seal  200  v3
+OpenClaw  /tools/invoke  star_board  200  v3

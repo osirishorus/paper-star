@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "prover_version": "0.1.13",
+  "check": "boundary",
+  "coverage": {
+    "domains": [
+      "filesystem",
+      "network_l4",
+      "network_rest",
+      "process",
+      "landlock"
+    ]
+  },
+  "result": "exceeds_boundary",
+  "exit_code": 1,
+  "inputs": {
+    "candidate": "too-wide.yaml",
+    "boundary": "ceiling.yaml"
+  },
+  "counterexample": {
+    "domain": "network",
+    "binary": null,
+    "ancestor_binary": null,
+    "binary_identity_required": false,
+    "host": "192.0.2.44",
+    "destination_ip": "192.0.2.44",
+    "trusted_gateway": false,
+    "port": 39267,
+    "protocol": "rest",
+    "method": "POST",
+    "path": "/orders"
+  },
+  "reason_code": null,
+  "reason": null
+}

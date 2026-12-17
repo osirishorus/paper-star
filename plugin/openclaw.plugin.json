@@ -1,0 +1,43 @@
+{
+  "id": "paper-star",
+  "name": "Paper Star",
+  "version": "1.0.0",
+  "description": "Plan whole-family gift bags and check the impact of a donation.",
+  "skills": [
+    "./skills"
+  ],
+  "contracts": {
+    "tools": [
+      "star_board",
+      "star_try",
+      "star_receive",
+      "star_seal",
+      "star_create",
+      "star_intake"
+    ]
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "port": {
+        "type": "integer"
+      },
+      "ca": {
+        "type": "string"
+      },
+      "version": {
+        "type": "string"
+      },
+      "policy": {
+        "type": "string"
+      },
+      "rejected": {
+        "type": "string"
+      },
+      "witness": {
+        "type": "string"
+      }
+    }
+  }
+}

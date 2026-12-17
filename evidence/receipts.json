@@ -1,0 +1,35 @@
+{
+  "version": "openshell-supervisor 0.1.13",
+  "policy": "within_boundary",
+  "rejected": "exceeds_boundary",
+  "witness": "POST /orders",
+  "receipts": [
+    {
+      "method": "GET",
+      "path": "/inventory",
+      "status": 200,
+      "requestId": "1e7c680b-661d-437b-a5a8-8155ecc9fd36",
+      "policy": null,
+      "reason": null,
+      "layer": null
+    },
+    {
+      "method": "GET",
+      "path": "/donors",
+      "status": 403,
+      "requestId": "7c680a34-c233-40ce-b3f6-571f4daa7ca2",
+      "policy": "stock",
+      "reason": "policy_denied",
+      "layer": "l7"
+    },
+    {
+      "method": "POST",
+      "path": "/orders",
+      "status": 403,
+      "requestId": "6e3fa84a-404f-4e49-bb86-d0c31b382d2c",
+      "policy": "stock",
+      "reason": "policy_denied",
+      "layer": "l7"
+    }
+  ]
+}

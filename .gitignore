@@ -1,0 +1,7 @@
+node_modules/
+.paper-star/
+.drive/
+*.log
+.DS_Store
+security/bin/
+.protected-drive/

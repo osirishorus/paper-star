@@ -1,0 +1,18 @@
+version: 1
+network_policies:
+  stock:
+    name: warehouse
+    binaries:
+      - path: /usr/bin/node
+    endpoints:
+      - host: 192.0.2.44
+        port: 39267
+        protocol: rest
+        enforcement: enforce
+        rules:
+          - allow:
+              method: GET
+              path: /inventory
+          - allow:
+              method: POST
+              path: /orders
